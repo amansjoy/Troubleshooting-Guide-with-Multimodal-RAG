@@ -1,0 +1,11 @@
+pymupdf
+langchain
+langchain-openai
+langchain-text-splitters
+chromadb
+pillow
+openai
+python-dotenv
+httpx
+sentence-transformers  # Fallback
+#pip install 'numpy<2' --upgrade --force-reinstall
